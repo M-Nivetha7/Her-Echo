@@ -65,7 +65,7 @@ The platform focuses on **empowerment, connection, and creating a safe space for
 - Gradient overlays and soft shadow effects  
 
 ---
-
+```
 ## 📁 Project Structure
 
 ├── App.tsx # Main application entry point
@@ -80,7 +80,7 @@ The platform focuses on **empowerment, connection, and creating a safe space for
 │ └── ui/ # shadcn/ui components (40+)
 └── styles/
 └── globals.css # Global styles & design tokens
-
+```
 yaml
 Copy code
 
